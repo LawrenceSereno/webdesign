@@ -1,0 +1,583 @@
+/* Reset default margin and padding for all elements */
+/* box-sizing: border-box includes padding and border in element's total width and height */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    /* Background gradient commented out, but you can use it for page background */
+    /* background: linear-gradient(to right,#0077ff); */
+    font-family: Arial, sans-serif; /* Sets font for the whole page */
+}
+
+/* Header section */
+header {
+    background-image: url(../src/img/backs.jpg); /* Background image for header */
+    height: 50vh; /* Header height set to half the viewport height */
+    display: flex; /* Flexbox to align content */
+    align-items: center; /* Vertically center items */
+    justify-content: space-between; /* Space between left and right items */
+    padding: 40px 10%; /* Padding: 40px top/bottom, 10% left/right */
+    background-repeat: no-repeat; /* Prevent background image from repeating */
+    background-size: 100% 100%; /* Stretch background to cover entire header */
+}
+
+.mysite {
+    position: sticky;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* space between logo and text */
+    font-size: 24px;
+}
+
+.lopg {
+  height: 50px;
+  width: 50px;
+  border-radius: 26px;
+  object-fit: cover;
+}
+/* Header main title */
+header h1 {
+    color: white; /* White text color */
+    margin: auto; /* Center horizontally */
+}
+
+/* Logo container in header */
+.logo {
+    display: flex; /* Flexbox for vertical stacking */
+    flex-direction: column; /* Stack children vertically */
+    align-items: flex-start; /* Align items to the left */
+    gap: 10px; /* Space between logo elements */
+}
+
+/* Logo image */
+.logo img {
+    width: 500px; /* Fixed width */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Logo title inside logo container */
+.logo h1 {
+    color: #FFD1DC; /* Pink color */
+    font-size: 2rem; /* Larger font size */
+}
+
+/* Navigation bar */
+nav {
+    display: flex; /* Flexbox for horizontal layout */
+    justify-content: space-between; /* Space between logo and nav links */
+    align-items: center; /* Vertically center items */
+    background: #222; /* Dark background color */
+    padding: 15px 20px; /* Padding inside nav */
+    position: relative; /* For positioning dropdown or mobile menu */
+    z-index: 1000; /* Make sure nav stays on top */
+}
+
+/* Nav logo text */
+nav .logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Nav menu list */
+nav ul {
+    list-style: none; /* Remove bullets */
+    display: flex; /* Horizontal menu items */
+    gap: 20px; /* Space between menu links */
+    transition: max-height 0.3s ease-in-out; /* Smooth toggle effect on mobile */
+}
+
+/* Nav links */
+nav ul li a {
+    text-decoration: none; /* Remove underline */
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s; /* Smooth color change on hover */
+}
+
+/* Nav links hover effect */
+nav ul li a:hover {
+    color: #1e90ff; /* Change color on hover */
+}
+
+/* Hamburger menu toggle - hidden by default */
+.menu-toggle {
+    display: none; /* Show only on mobile */
+    flex-direction: column; /* Vertical bars */
+    cursor: pointer;
+}
+
+/* Hamburger bars */
+.menu-toggle span {
+    height: 3px;
+    width: 25px;
+    background: white;
+    margin: 4px 0;
+    border-radius: 5px; /* Rounded edges */
+    transition: 0.3s; /* Smooth transition */
+}
+
+/* Banner text styles */
+.banner h2 {
+    font-size: 2.5rem; /* Large heading */
+    margin-bottom: 10px; /* Space below */
+}
+
+.banner p {
+    font-size: 1.2rem; /* Paragraph size */
+    opacity: 0.9; /* Slightly faded */
+    margin-bottom: 20px; /* Space below */
+}
+
+.banner {
+    color: black; /* Text color */
+    text-align: right; /* Align text to right */
+    max-width: 500px; /* Limit width */
+}
+
+/* Header main heading color */
+.headerh1 {
+    color: white;
+}
+
+/* Button styling */
+.btn {
+    background-color: #1e90ff; /* Blue background */
+    font-size: 1.1rem; /* Text size */
+    border-radius: 30px; /* Rounded pill shape */
+    color: white;
+    padding: 12px 28px; /* Vertical and horizontal padding */
+    border: none; /* Remove border */
+    cursor: pointer; /* Pointer cursor on hover */
+    text-transform: uppercase; /* Capital letters */
+    transition: 0.3s ease; /* Smooth hover */
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #1c7ed6; /* Darker blue */
+    transform: scale(1.1); /* Slightly enlarge */
+}
+
+/* Button focus (keyboard navigation) */
+.btn:focus {
+    outline: none; /* Remove default outline */
+}
+
+/* Cards container */
+.cards {
+    display: flex; /* Use flexbox */
+    justify-content: center; /* Center cards horizontally */
+    gap: 20px; /* Space between cards */
+    flex-wrap: wrap; /* Allow wrapping on small screens */
+    margin: 50px auto; /* Vertical spacing and center horizontally */
+    max-width: 1300px; /* Max width container */
+    padding: 0 20px; /* Horizontal padding */
+}
+
+/* Individual card */
+.card {
+    background-color: grey;
+    border-radius: 10px; /* Rounded corners */
+    color: black;
+    padding: 20px; /* Inner spacing */
+    width: 280px; /* Fixed width */
+    box-sizing: border-box;
+    text-align: center;
+    transition: 0.3s; /* Smooth hover */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Shadow */
+}
+
+/* Card hover effect for shadow */
+.card:hover {
+    box-shadow: 0 18px 16px 0 rgba(0,0,0,0.2);
+}
+
+/* Card title */
+.card h3 {
+    padding: 20px 10px; /* Vertical and horizontal padding */
+}
+
+/* Icon inside card */
+.icon {
+    font-size: 40px; /* Large size */
+    margin-bottom: 15px; /* Space below icon */
+}
+
+/* Button inside card */
+.btsn {
+    color: white;
+    text-decoration: none;
+    background-color: #1c7ed6;
+    border: none;
+    border-radius: 30px;
+    padding: 9px 15px;
+    cursor: pointer;
+    text-transform: uppercase;
+    display: inline-block; /* Allows margin */
+    margin-top: 10px; /* Space above button */
+}
+
+/* New section container with image and text side by side */
+.new-section {
+    display: flex; /* Flex row */
+    align-items: center; /* Vertically center */
+    gap: 2rem; /* Space between image and text */
+    padding: 60px 10%; /* Padding top/bottom and left/right */
+}
+
+/* About us section background */
+.about-us {
+    background: #333; /* Dark background */
+}
+
+/* Left side container */
+.lefs {
+    flex: 1; /* Takes available space */
+}
+
+/* Left image */
+.leftsd {
+    width: 500px; /* Width of image */
+    max-width: 300px; /* Max width for responsiveness */
+    height: auto;
+    border-radius: 8px; /* Rounded corners */
+}
+
+/* Text inside new section */
+.new-section h3,
+.new-section p,
+.new-section .btsn {
+    color: white;
+    margin: 0 0 1rem 0; /* Bottom margin for spacing */
+}
+
+/* Button style */
+.buttons {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #1c7ed6;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Testimonials section container */
+.Testimonials {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; /* Allow wrapping */
+    justify-content: space-between;
+    gap: 20px;
+    margin: 50px auto;
+    max-width: 1300px;
+    padding: 0 20px;
+}
+
+/* Individual testimonial card */
+.cardes {
+    background-color: rgba(255, 255, 255, 0.3); /* Transparent white */
+    padding: 50px;
+    justify-content: space-evenly;
+    border-radius: 10px;
+    text-align: center;
+    width: 350px; /* Fixed width */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Testimonial image */
+.img1 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; /* Circle image */
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+/* Container aligned to right */
+.container-Us {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Main content container */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem; /* Top-bottom and left-right padding */
+}
+
+/* Contact section using grid to put form and map side-by-side */
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 4rem; /* Space between columns */
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 3rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Right padding inside the contact form */
+.contact-form {
+    padding-right: 2rem;
+}
+
+/* Contact form title */
+.contact-form h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #333;
+    font-weight: 300;
+}
+
+/* Each form group (label + input/textarea) */
+.form-group {
+    margin-bottom: 1.5rem; /* Space between fields */
+}
+
+/* Label styling */
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem; /* Space below label */
+    color: #666;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Inputs and textarea style */
+.form-group input,
+.form-group textarea {
+    width: 100%; /* Full width */
+    padding: 0.8rem 0; /* Vertical padding */
+    border: none;
+    border-bottom: 1px solid #ddd; /* Underline style */
+    background: transparent;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+/* Border color changes on focus for inputs */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-bottom-color: #007bff; /* Blue underline on focus */
+}
+
+/* Textarea specific styles */
+.form-group textarea {
+    resize: vertical; /* User can resize vertically */
+    min-height: 100px; /* Minimum height */
+}
+
+/* Submit button styling */
+.submit-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+    margin-top: 1rem; /* Space above button */
+}
+
+/* Submit button hover effect */
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Map section container */
+.map-section {
+    position: relative; /* For absolute positioning if needed */
+}
+
+/* Map placeholder background */
+.map-placeholder {
+    width: 100%;
+    height: 400px; /* Fixed height */
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Contact information below map */
+.contact-info {
+    margin-top: 2rem; /* Space above */
+}
+
+/* Each contact info row */
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+}
+
+/* Icon for contact info */
+.contact-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #007bff;
+    border-radius: 50%; /* Circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem; /* Space between icon and text */
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Text next to icon */
+.contact-text {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Footer styles */
+.footer {
+    background-color: #222;
+    color: #eee;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Container for footer columns */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px; /* Space between footer columns */
+}
+
+/* Individual footer column */
+.footer-column {
+    flex: 1 1 160px; /* Flexible but minimum width 160px */
+    min-width: 160px;
+}
+
+/* Footer column titles */
+.footer-column h4 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+/* Footer links list */
+.footer-column ul {
+    list-style: none; /* No bullets */
+    padding: 0;
+}
+
+/* Each footer list item */
+.footer-column ul li {
+    margin-bottom: 10px; /* Space between items */
+}
+
+/* Footer links */
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* Footer link hover */
+.footer-column ul li a:hover {
+    color: #007bff;
+}
+
+/* Footer bottom copyright */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 20px auto 0;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+}
+
+/* Responsive styles */
+
+/* For screens smaller than 768px (tablets and phones) */
+@media (max-width: 768px) {
+    /* Contact section stacks vertically */
+    .contact-section {
+        grid-template-columns: 1fr; /* One column */
+        gap: 2rem; /* Smaller gap */
+        padding: 2rem;
+    }
+
+    .contact-form {
+        padding-right: 0; /* Remove right padding on smaller screens */
+    }
+
+    /* New section stacks vertically */
+    .new-section {
+        flex-direction: column; /* Stack items */
+        text-align: center;
+    }
+
+    /* Left side image responsive */
+    .leftsd {
+        max-width: 100%; /* Full width */
+    }
+
+    /* Testimonials stack vertically */
+    .Testimonials {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Responsive testimonial image */
+    .img1 {
+        max-width: 100%;
+    }
+
+    /* Navigation menu for mobile */
+    nav ul {
+        position: absolute;
+        top: 60px; /* Below the nav */
+        left: 0;
+        width: 100%;
+        flex-direction: column; /* Vertical menu */
+        background: #222;
+        overflow: hidden;
+        max-height: 0; /* Hidden by default */
+    }
+
+    /* When menu is active (open) */
+    nav ul.active {
+        max-height: 500px; /* Show menu */
+    }
+
+    /* Menu list items take full width */
+    nav ul li {
+        width: 100%;
+    }
+
+    /* Menu links become block with padding */
+    nav ul li a {
+        display: block;
+        padding: 15px;
+        border-top: 1px solid #333; /* Divider between items */
+    }
+
+    /* Show hamburger toggle */
+    .menu-toggle {
+        display: flex;
+    }
+}
